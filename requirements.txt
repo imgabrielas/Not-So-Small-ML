@@ -6,6 +6,9 @@ pandas==3.0.5
 matplotlib==3.11.1
 seaborn==0.13.2
 
+# Statistics
+statsmodels==0.15.0
+
 # Machine learning
 scikit-learn==1.9.0
 xgboost==3.4.1
